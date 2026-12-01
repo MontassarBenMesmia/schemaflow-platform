@@ -1,4 +1,4 @@
-FROM node:22.23.4-alpine AS frontend-build
+FROM node:22.23.5-alpine AS frontend-build
 RUN apk add --no-cache --upgrade ca-certificates
 WORKDIR /workspace/frontend
 COPY frontend/package*.json ./
